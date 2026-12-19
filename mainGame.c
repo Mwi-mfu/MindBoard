@@ -8,8 +8,10 @@ int main() {
     mainMenu();
     printf("Option: ");
     
-    int *option = NULL;
-    scanf("%d", option);
+    int option;
+    scanf("%d", &option);
 
+    
+    
     return 0;
 }

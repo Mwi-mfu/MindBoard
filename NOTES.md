@@ -18,5 +18,4 @@
         #endif
         ```
         
-
-    
+2. Macro is a named fragment of code or value defined using the #define preprocessor directive that gets replaced directly in your source code before compilation.
