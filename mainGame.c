@@ -5,6 +5,11 @@
 
 int main() {
     gameBanner();
+    mainMenu();
+    printf("Option: ");
     
+    int *option = NULL;
+    scanf("%d", option);
+
     return 0;
 }
