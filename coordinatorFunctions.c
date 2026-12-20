@@ -3,6 +3,7 @@
 #include <unistd.h>
 
 #include "bannersAndMenus.h"
+#include "./helpers.h"
 // Just in case
 /*
 #ifdef _WIN32

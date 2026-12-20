@@ -4,6 +4,7 @@
 // My libraries
 #include "./bannersAndMenus.h"
 #include "./coordinatorFunctions.h"
+#include "./helpers.h"
 
 int main() {
     gameBanner();
