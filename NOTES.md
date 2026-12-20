@@ -21,3 +21,5 @@
 2. Macro is a named fragment of code or value defined using the #define preprocessor directive that gets replaced directly in your source code before compilation.
 
 3.  preprocessor is a text-editing program that automatically prepares your source code before the actual compiler translates it into machine code. Takes out comments, replaces macros, pasting other files and skipping or including code. It uses preprocessor directives.
+
+4. Sometimes the input buffer will keep an extra `\n` or EOF (-1). So you run multiple `getchar()` to extract them.
