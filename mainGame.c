@@ -2,6 +2,7 @@
 #include <pthread.h>
 // My libraries
 #include "./bannersAndMenus.h"
+#include "./coordinatorFunctions.h"
 
 int main() {
     gameBanner();
@@ -10,6 +11,8 @@ int main() {
     
     int option;
     scanf("%d", &option);
+
+    mainMenuSelect(option);
 
     
     
