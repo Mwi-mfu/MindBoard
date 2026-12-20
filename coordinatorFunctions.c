@@ -1,5 +1,8 @@
 #include <stdio.h>
+#include <stdbool.h>
 #include <unistd.h>
+
+#include "bannersAndMenus.h"
 // Just in case
 /*
 #ifdef _WIN32
@@ -30,11 +33,11 @@ static void wait_any_key(void) {
 #endif
 */
 
-void mainMenuSelect (int option);
+bool mainMenuSelect (int option);
 
 
 
-void mainMenuSelect (int option) {
+bool mainMenuSelect (int option) {
     switch (option)
     {
     case 1:
@@ -47,13 +50,18 @@ void mainMenuSelect (int option) {
         printf("Case 1 works");
         break;
     case 4:
-        printf("Case 1 works");
+        _exit(0);
         break;
     default:
-        printf("Select an valid option. \nPress any button.\n\n");
+        printf("\033[2J\033[H");
+        fflush(stdout);
+
+        printf("\nSelect an valid option. \nPress any button.\n\n");
         int c;
         while ((c = getchar()) != '\n' && c != EOF);
         getchar();
+        return true;
         break;
     }
+    return false;
 }

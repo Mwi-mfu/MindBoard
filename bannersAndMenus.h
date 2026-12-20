@@ -2,6 +2,7 @@
 #define BANNERS_AND_MENUS_H
 
 void gameBanner ();
+void clearScreen ();
 void mainMenu ();
 
 #endif

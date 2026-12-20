@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <stdbool.h>
 #include <pthread.h>
 // My libraries
 #include "./bannersAndMenus.h"
@@ -12,7 +13,8 @@ int main() {
     int option;
     scanf("%d", &option);
 
-    mainMenuSelect(option);
+    bool retry = mainMenuSelect(option);
+    if (retry) main();
 
     
     
