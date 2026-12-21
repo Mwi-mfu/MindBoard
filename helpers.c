@@ -5,3 +5,8 @@ void clearScreen () {
     printf("\033[2J\033[H");
     fflush(stdout);
 }
+
+int generateNumber() {
+    srand((unsigned int)time(NULL));
+    return rand();
+}
